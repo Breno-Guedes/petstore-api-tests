@@ -4,6 +4,7 @@ Projeto da atividade de fixação de testes de API. A collection foi criada no P
 
 Alunos:
 - Breno de Souza Guedes
+- Marina Alves dos Santos
 
 ## Objetivos
 

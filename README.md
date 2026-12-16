@@ -2,6 +2,9 @@
 
 Projeto da atividade de fixação de testes de API. A collection foi criada no Postman e é executada pelo Newman contra a API pública Swagger Petstore (`https://petstore.swagger.io/v2`). O escopo principal deste repositório é o módulo **Pet**.
 
+Alunos:
+- Breno de Souza Guedes
+
 ## Objetivos
 
 - Validar operações de cadastro, consulta, atualização, envio de imagem e exclusão de pets.

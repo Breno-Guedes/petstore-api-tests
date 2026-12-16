@@ -146,4 +146,4 @@ Para manter evidência rastreável, registre junto ao relatório a data, as vers
 | `newman/` | Relatórios HTML gerados pelo Newman. |
 | `README.md` | Apresentação e instruções resumidas do projeto. |
 | `comando_report_newman.md` | Referência de comandos Newman mantida no projeto. |
-| `Documentação_Teste.pdf` | Versão em PDF desta documentação. |
+| `Documentação_Teste.md` | Versão em markdown desta documentação. |
